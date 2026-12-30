@@ -1,39 +1,37 @@
-# 👋 Introducing Myself
+# Apratim Bajpai
 
-![Header Image](https://github.com/Ape12b/Ape12b.github.io/blob/main/header_profile.webp)
+**Applied AI · Scientific computing · Engineering delivery**
 
-Hello, I'm **Apratim**.
+I'm a mechanical engineer and researcher who enjoys turning complicated real-world problems into useful tools. My background is in cell mechanics (Ph.D., NYU; postdoctoral research at Mount Sinai), machine learning (M.S. Computer Science, Georgia Tech, completed 2025), and delivering engineering and manufacturing projects.
 
-- 👨‍🔬 **Research Scientist** with a Ph.D. in Mechanobiology and 11+ years of academic and industrial experience, specializing in data analysis, bioinformatics, and interdisciplinary research.
-- 💡 **Machine Learning Enthusiast** currently pursuing an MS in Computer Science, focusing on advanced machine learning and deep learning techniques, including semi-supervised learning and transformers.
-- 🛠️ **Technical Skills**: Proficient in Python, MATLAB, SQL, and cloud platforms like Azure. Experienced in developing scalable ETL pipelines, data processing, and visualization with tools like Pandas, NumPy, and Matplotlib.
-- 🧬 **Life Sciences Expertise**: Extensive experience with image and signal processing, statistical experiment design, and biomedical data from techniques like mass spectrometry, single-cell genomics, and atomic force microscopy.
-- 📊 **Data-Driven Decision Maker**: Demonstrated success in leveraging data to improve operational efficiencies, develop predictive models, and provide actionable insights for real-world applications.
-- 🚀 **Project Leader**: Proven ability to lead cross-functional teams in research and industry settings, from project inception through completion, ensuring data integrity, scalability, and impactful outcomes.
-- 🌐 **Lifelong Learner**: Passionate about staying updated with the latest in technology and science, including certifications in TensorFlow and Apache Airflow for data engineering and ML model deployment.
-- 🏆 **Notable Achievements**: Author of 12+ peer-reviewed publications with over 200 citations, showcasing research impact in the fields of vascular cell mechanosensation and health informatics.
+I care as much about how a system fails as about how impressive its demo looks.
 
+[Portfolio and CV](https://ape12b.github.io/) · [LinkedIn](https://www.linkedin.com/in/apratim-bajpai) · [Research publications](https://scholar.google.com/citations?hl=en&user=pTPTy6AAAAAJ)
 
-## 🌐 Projects
-Welcome to my portfolio, where I showcase my projects.
-- [Kidney disease classification with version control using MLFLOW and DVC.](https://github.com/Ape12b/kidney_disease_classification_MLFLOW.git).
-- [TitanOps: End-to-End MLOps Deployment with Kubernetes, Azure Arc, and GitOps](https://github.com/Ape12b/k8s_az_classifier).
+## Selected work
 
-## 🛠 Tools
-- **Languages:** Python, MATLAB, SQL  
-- **Databases:** Azure SQL, Google BigQuery, MySQL  
-- **Visualization:** Tableau, Power BI, Looker Studio  
-- **Machine Learning:** TensorFlow, scikit-learn, PyTorch  
-- **Data Processing:** Pandas, NumPy, Apache Airflow  
-- **Cloud Platforms:** Microsoft Azure 
+| Project | What it shows |
+| --- | --- |
+| [SignFlow](https://github.com/Ape12b/aws_agents_human) | An AI-assisted manufacturing planning prototype: structured extraction from approved briefs, deterministic material calculations, and explicit human approval. [Verification and limitations](https://github.com/Ape12b/aws_agents_human/blob/master/docs/VERIFICATION.md) |
+| [TitanOps](https://github.com/Ape12b/k8s_az_classifier) | An MLOps deployment demonstration: FastAPI, containers, Kubernetes and GitOps with Azure Arc. |
+| [Cell FEM](https://github.com/Ape12b/cell_FEM) | A small, runnable finite-element simulation of 2-D cell migration and contact; a research baseline, not a calibrated biological model. |
+| [Atomic force microscopy analyzer](https://github.com/Ape12b/AFM_DataProcessing) | A recorded research software workflow for inspecting force measurements and extracting peaks. The repository is a demo archive, not the analyzer's source. |
+| [Prose & Plunder](https://github.com/Ape12b/book_writer_llm_integration) | A pirate-ship writing workspace built for Kiroween 2026: local manuscripts, source-backed reading capture, optional permission-scoped AI, and 3D scene direction. [Windows evaluation build](https://github.com/Ape12b/book_writer_llm_integration/releases/tag/kiroween-2026) |
 
-### 📜 Licenses & Certifications
+## Research
 
-- [Astronomer Certification for Apache Airflow Fundamentals](https://www.credly.com/badges/67fbcc07-45c0-424c-abca-75fb2b474fa0/linked_in_profile)  
-- [Data Analyst Professional Certificate - DataCamp](https://www.datacamp.com/certificate/DA0027349171777)  
-- [DeepLearning.AI TensorFlow Developer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/VMZQ44UEJEB8)  
-- [TensorFlow Developer Certificate](https://www.credential.net/1008878c-2a31-4ffa-8e87-b07fb9754fc4)  
+My work focuses on how cells sense, generate and transmit mechanical forces. A few papers:
 
-## 🤝 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apratim-bajpai)
-[![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=About.me&logoColor=white)](https://Ape12b.github.io)
+- [The Interplay Between Cell-Cell and Cell-Matrix Forces Regulates Cell Migration Dynamics](https://doi.org/10.1016/j.bpj.2019.10.015), *Biophysical Journal* (2019), first author.
+- [Aging-associated decline in vascular smooth muscle cell mechanosensation is mediated by Piezo1 channel](https://doi.org/10.1111/acel.14036), *Aging Cell* (2024).
+- [Single-Cell Analysis of Contractile Forces in iPSC-Derived Cardiomyocytes](https://doi.org/10.3390/ijms241713416), *International Journal of Molecular Sciences* (2023).
+
+## Beyond the code
+
+I make historical documentaries at [Kalpa View](https://www.youtube.com/@KalpaView), combining archival research, storytelling and AI-assisted visual production. [Watch the Rani Lakshmibai documentary](https://www.youtube.com/watch?v=Yllzo6jfpV8).
+
+## Technical interests
+
+Python · MATLAB · PyTorch · TensorFlow · scikit-learn · finite-element modeling · computer vision · Docker · Kubernetes · cloud deployment · evaluation of AI systems.
+
+The account also contains historical learning and course repositories. The selected work above is the best place to start; project READMEs describe scope and limitations.
